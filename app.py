@@ -6,7 +6,7 @@ from scipy.signal import butter, filtfilt
 from scipy.integrate import cumulative_trapezoid
 
 # Mittausdata
-url = "https://raw.githubusercontent.com/quantumchip/soveltavan-matematiikan-ja-fysiikan-projekti/main/Data/"
+url = "https://raw.githubusercontent.com/quantumchip/soveltavan-matematiikan-ja-fysiikan-projekti/main/data/"
 acc = pd.read_csv(url + "Linear%20Acceleration.csv")
 gps = pd.read_csv(url + "Location.csv")
 
